@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Development archives
+archive/
+
+# Generated reports
+reports/
+*.xlsx
+*.csv
+
+# Local building models
+*.ifc
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Private configuration
+.env
+.streamlit/secrets.toml
+
+# Redistributable demonstration models
+!/models/duplex.ifc
+!/models/test_building.ifc
